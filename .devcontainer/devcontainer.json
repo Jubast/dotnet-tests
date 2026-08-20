@@ -1,0 +1,22 @@
+{
+  "name": "odata-test",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu-24.04",
+  "features": {
+    "ghcr.io/devcontainers/features/common-utils:2": {
+      "installZsh": false,
+      "installOhMyZsh": false,
+      "upgradePackages": true
+    },
+    "ghcr.io/devcontainers/features/dotnet:2": {}
+  },
+  "customizations": {
+    "vscode": { 
+      "extensions": [
+        "ms-dotnettools.csdevki"
+      ],
+      "settings": {
+        
+      }
+    }
+  }
+}
